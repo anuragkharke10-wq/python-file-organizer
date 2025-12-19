@@ -1,0 +1,7 @@
+# Python File Organizer
+
+Organizes files in a target folder into subfolders (Images, PDFs, Docs, Videos, etc.).
+
+## Run
+```bash
+python organizer.py
